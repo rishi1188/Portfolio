@@ -112,8 +112,7 @@ export function PortfolioSections({ data }: { data: PortfolioData }) {
                     {project.tools.map((tool) => <span key={tool} className="rounded-full border border-border bg-background px-3 py-1.5 text-xs text-muted-foreground">{tool}</span>)}
                   </div>
                   <div className="mt-auto flex gap-3 pt-8">
-                    <span aria-disabled="true" className="inline-flex min-h-10 cursor-not-allowed items-center gap-2 rounded-lg border border-border px-3 text-sm text-muted-foreground/70">Live demo unavailable</span>
-                    <a href={project.githubUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-secondary px-3 text-sm text-foreground transition-colors hover:bg-secondary/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"><Github size={15} aria-hidden="true" /> GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
+                    {project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-secondary px-3 text-sm text-foreground transition-colors hover:bg-secondary/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"><Github size={15} aria-hidden="true" /> GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>}
                   </div>
                 </article>
               </Reveal>

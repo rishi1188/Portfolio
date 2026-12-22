@@ -2,7 +2,7 @@
 name: Thota Rushivardhan Reddy
 nickname: Rishi
 role: AI Trainer
-summary: I build AI agents and know how to check their work.
+summary: AI Trainer | Prompt & Response Quality | Handshake AI (Freelancer)
 about: Final-year CSE (AI/ML) student and AI Evaluator at Handshake AI (freelance). I built a Python bug-fixing agent that solved all 6 benchmark tasks with test-verified fixes, and debugged CORS, API-key and build failures to get a deployed Gemini app working.
 stats:
   - value: 6/6
@@ -40,7 +40,7 @@ projects:
       - Fixed a broken production deployment by tracing root causes across Node.js compatibility, CORS, API keys and build configuration.
       - Opened 10 government welfare schemes to Hindi, Telugu, Tamil and English users with a Gemini-powered assistant with voice input.
     liveUrl: '#'
-    githubUrl: https://github.com/rishi1188
+    githubUrl: ''
 experience:
   - role: AI Evaluator
     company: Handshake AI
