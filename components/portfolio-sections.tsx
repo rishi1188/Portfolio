@@ -60,7 +60,7 @@ export function PortfolioSections({ data }: { data: PortfolioData }) {
               <h1 aria-label={data.name} className="max-w-4xl text-balance text-5xl font-semibold leading-[1.05] tracking-[-0.055em] text-foreground sm:text-6xl lg:text-7xl">
                 {data.name.split(' ').map((word, index, words) => <motion.span key={`${word}-${index}`} aria-hidden="true" className={`mr-[0.22em] inline-block ${index === words.length - 1 ? 'gradient-text' : ''}`} initial={reduceMotion ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.32, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}>{word}</motion.span>)}<span aria-hidden="true" className="gradient-text">.</span>
               </h1>
-              <p className="mt-6 max-w-2xl text-xl leading-8 text-muted-foreground sm:text-2xl">{data.summary}</p>
+              <p className="mt-6 max-w-2xl text-xl font-bold leading-8 text-muted-foreground sm:text-2xl">{data.summary}</p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <a href="#projects" className="gradient-button inline-flex min-h-12 items-center gap-2 rounded-xl px-5 text-sm font-medium shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">
                   View projects <ArrowDown size={16} aria-hidden="true" />
@@ -83,16 +83,6 @@ export function PortfolioSections({ data }: { data: PortfolioData }) {
 
       <section className="px-5 pb-24 sm:px-8">
         <div className="mx-auto max-w-6xl">
-          <Reveal>
-            <div className="grid gap-px overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
-              {data.stats.map((stat) => (
-                <div key={stat.label} className="bg-card px-6 py-6 sm:px-7">
-                  <p className="font-sans text-3xl font-semibold tracking-tight text-foreground">{stat.value}</p>
-                  <p className="mt-2 text-sm text-muted-foreground">{stat.label}</p>
-                </div>
-              ))}
-            </div>
-          </Reveal>
           <Reveal className="mt-20 max-w-3xl">
             <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-accent">A little about me</p>
             <p className="text-pretty text-lg leading-8 text-muted-foreground">{data.about}</p>
