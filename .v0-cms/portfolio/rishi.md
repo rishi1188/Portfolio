@@ -28,7 +28,7 @@ projects:
       - 18 offline tests running in a GitHub Actions CI pipeline.
       - Live Streamlit UI that streams every step and exports the fix as a diff.
     liveUrl: '#'
-    githubUrl: https://github.com/rishi1188
+    githubUrl: https://github.com/rishi1188/AI-Agent
   - title: Jan Saathi
     subtitle: AI Citizen Assistance Portal
     period: '2026'
@@ -40,7 +40,7 @@ projects:
       - Fixed a broken production deployment by tracing root causes across Node.js compatibility, CORS, API keys and build configuration.
       - Opened 10 government welfare schemes to Hindi, Telugu, Tamil and English users with a Gemini-powered assistant with voice input.
     liveUrl: '#'
-    githubUrl: ''
+    githubUrl: https://github.com/rishi1188/Jan-Saathi
 experience:
   - role: AI Evaluator
     company: Handshake AI
