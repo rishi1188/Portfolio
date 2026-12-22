@@ -1,7 +1,7 @@
 ---
 name: Thota Rushivardhan Reddy
 nickname: Rishi
-role: AI Engineer · AI Evaluator
+role: AI Trainer
 summary: I build AI agents and know how to check their work.
 about: Final-year CSE (AI/ML) student and AI Evaluator at Handshake AI (freelance). I built a Python bug-fixing agent that solved all 6 benchmark tasks with test-verified fixes, and debugged CORS, API-key and build failures to get a deployed Gemini app working.
 stats:
